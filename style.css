@@ -11,3 +11,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 @media(max-width:600px){.hero h1{font-size:clamp(42px,13vw,68px)!important;line-height:.98}.grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px}.product,.product-card{min-width:0}.modalbox{padding:18px}}
 @media(max-width:380px){.grid{grid-template-columns:1fr!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* Shared responsive action layout: keep action groups in rows and outside input controls. */
+.action-toolbar,.actions-toolbar,.button-toolbar,.button-group,.btn-group,.quick-actions,.floating-actions,.chat-actions,.ai-actions,.action-buttons,.top-actions,.header-actions,.toolbar-actions,.hero-actions,.actions,.buttons,.form-actions,.product-actions,.cart-actions,.checkout-actions{display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;align-items:center!important;gap:10px!important;max-width:100%}
+.action-toolbar>*,.actions-toolbar>*,.button-toolbar>*,.button-group>*,.btn-group>*,.quick-actions>*,.floating-actions>*,.chat-actions>*,.ai-actions>*,.action-buttons>*,.top-actions>*,.header-actions>*,.toolbar-actions>*,.hero-actions>*,.actions>*,.buttons>*,.form-actions>*,.product-actions>*,.cart-actions>*,.checkout-actions>*{flex:0 1 auto!important;min-width:0!important}
+.chat-composer,.composer,.input-area{display:flex!important;flex-flow:row nowrap!important;align-items:center!important;gap:8px!important;min-width:0!important}
+.chat-composer input,.chat-composer textarea,.composer input,.composer textarea,.input-area input,.input-area textarea{flex:1 1 auto!important;min-width:0!important}
+@media(max-width:600px){.action-toolbar,.actions-toolbar,.button-toolbar,.button-group,.btn-group,.quick-actions,.floating-actions,.chat-actions,.ai-actions,.action-buttons,.top-actions,.header-actions,.toolbar-actions,.hero-actions,.actions,.buttons,.form-actions,.product-actions,.cart-actions,.checkout-actions{gap:7px!important}.form-actions button,.product-actions button,.cart-actions button,.checkout-actions button{min-height:42px!important}}
