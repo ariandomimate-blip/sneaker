@@ -1,21 +1,456 @@
 {
-  "version": 1,
-  "usage": "Use only your own, licensed, or otherwise authorized product images and product data.",
+  "version": 2,
+  "usage": "Produktbilder aus assets/products; Preise enthalten den zuvor gewünschten Aufschlag von 30 %. Produktangaben und Größen gemäß bereitgestellter Liste.",
   "categories": [
-    {"id":"running","name":"Running"},
-    {"id":"street","name":"Street"},
-    {"id":"basketball","name":"Basketball"},
-    {"id":"lifestyle","name":"Lifestyle"},
-    {"id":"limited","name":"Limited"}
+    {
+      "id": "running",
+      "name": "Running"
+    },
+    {
+      "id": "street",
+      "name": "Street"
+    },
+    {
+      "id": "basketball",
+      "name": "Basketball"
+    },
+    {
+      "id": "lifestyle",
+      "name": "Lifestyle"
+    },
+    {
+      "id": "limited",
+      "name": "Limited"
+    }
   ],
   "products": [
-    {"id":"runner","name":"Runner One","category":"running","price":89.90,"sizes":[36,37,38,39,40,41,42,43,44,45,46,47],"image":"assets/products/runner-one.jpg","description":"Leichter Alltags- und Running-Sneaker mit atmungsaktivem Obermaterial und komfortabler Dämpfung."},
-    {"id":"street","name":"Street Force","category":"street","price":99.90,"sizes":[36,37,38,39,40,41,42,43,44,45,46,47],"image":"assets/products/street-force.jpg","description":"Urbaner Sneaker für Alltag und Streetwear mit stabiler Sohle und markanter Silhouette."},
-    {"id":"limited","name":"Limited Drop 01","category":"limited","price":129.90,"sizes":[38,39,40,41,42,43,44,45],"image":"assets/products/limited-drop-01.jpg","description":"Limitierte Eigenkreation mit exklusivem Drop-Charakter und hochwertigem Finish."},
-    {"id":"classic","name":"Classic Core","category":"lifestyle","price":79.90,"sizes":[36,37,38,39,40,41,42,43,44,45,46],"image":"assets/products/classic-core.jpg","description":"Cleanes Everyday-Design für einen vielseitigen minimalistischen Look."},
-    {"id":"speed","name":"Speed Runner","category":"running","price":109.90,"sizes":[38,39,40,41,42,43,44,45,46,47],"image":"assets/products/speed-runner.jpg","description":"Sportlicher Laufschuh mit dynamischem Profil und komfortabler Dämpfung."},
-    {"id":"urban","name":"Urban Edge","category":"street","price":94.90,"sizes":[36,37,38,39,40,41,42,43,44,45,46,47],"image":"assets/products/urban-edge.jpg","description":"Modernes Streetwear-Profil mit robustem Aufbau und vielseitigem Styling."},
-    {"id":"drop2","name":"Limited Drop 02","category":"limited","price":139.90,"sizes":[39,40,41,42,43,44,45],"image":"assets/products/limited-drop-02.jpg","description":"Neue limitierte Eigenedition für Sammler und Sneaker-Fans."},
-    {"id":"daily","name":"Daily Motion","category":"lifestyle","price":84.90,"sizes":[36,37,38,39,40,41,42,43,44,45,46,47],"image":"assets/products/daily-motion.jpg","description":"Komfortabler Sneaker für jeden Tag mit leichter, flexibler Konstruktion."}
+    {
+      "id": "mcqueen-black",
+      "name": "Oversized Sneaker – Schwarz",
+      "category": "lifestyle",
+      "price": 143,
+      "sizes": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "image": "assets/products/IMG_9111.jpeg",
+      "gallery": [
+        "assets/products/IMG_9111.jpeg",
+        "assets/products/IMG_9112.jpeg",
+        "assets/products/IMG_9113.jpeg",
+        "assets/products/IMG_9114.jpeg",
+        "assets/products/IMG_9115.jpeg",
+        "assets/products/IMG_9116.jpeg",
+        "assets/products/IMG_9117.jpeg",
+        "assets/products/IMG_9118.jpeg",
+        "assets/products/IMG_9119.jpeg"
+      ],
+      "description": "Schwarzer Ledersneaker mit markanter Oversized-Sohle, cleanem Schnürdesign und kontrastierenden goldfarbenen Fersendetails."
+    },
+    {
+      "id": "the-ten-red",
+      "name": "The Ten – High Sneaker",
+      "category": "limited",
+      "price": 156,
+      "sizes": [
+        42,
+        43,
+        44,
+        45
+      ],
+      "image": "assets/products/IMG_9121.jpeg",
+      "gallery": [
+        "assets/products/IMG_9120.jpeg",
+        "assets/products/IMG_9121.jpeg",
+        "assets/products/IMG_9122.jpeg",
+        "assets/products/IMG_9123.jpeg",
+        "assets/products/IMG_9124.jpeg",
+        "assets/products/IMG_9125.jpeg",
+        "assets/products/IMG_9126.jpeg",
+        "assets/products/IMG_9127.jpeg",
+        "assets/products/IMG_9128.jpeg",
+        "assets/products/IMG_9129.jpeg"
+      ],
+      "description": "High-Top-Sneaker aus Leder mit kontrastierenden Farbflächen, seitlichem Swoosh und charakteristischen Off-White-Details."
+    },
+    {
+      "id": "stone-island-574",
+      "name": "Stone Island x 574",
+      "category": "street",
+      "price": 110.5,
+      "sizes": [
+        40,
+        41.5,
+        42,
+        43,
+        45
+      ],
+      "image": "assets/products/IMG_9131.jpeg",
+      "gallery": [
+        "assets/products/IMG_9130.jpeg",
+        "assets/products/IMG_9131.jpeg",
+        "assets/products/IMG_9132.jpeg",
+        "assets/products/IMG_9133.jpeg",
+        "assets/products/IMG_9134.jpeg",
+        "assets/products/IMG_9135.jpeg",
+        "assets/products/IMG_9136.jpeg",
+        "assets/products/IMG_9137.jpeg",
+        "assets/products/IMG_9138.jpeg",
+        "assets/products/IMG_9139.jpeg"
+      ],
+      "description": "Retro-Laufsilhouette mit Veloursleder- und Textil-Elementen, markanter Zungenlasche und mehrfarbigen Einsätzen."
+    },
+    {
+      "id": "mcqueen-white",
+      "name": "Oversized Sneaker – Weiß",
+      "category": "lifestyle",
+      "price": 143,
+      "sizes": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "image": "assets/products/IMG_9141.jpeg",
+      "gallery": [
+        "assets/products/IMG_9141.jpeg",
+        "assets/products/IMG_9142.jpeg",
+        "assets/products/IMG_9143.jpeg",
+        "assets/products/IMG_9144.jpeg",
+        "assets/products/IMG_9145.jpeg",
+        "assets/products/IMG_9146.jpeg",
+        "assets/products/IMG_9147.jpeg",
+        "assets/products/IMG_9148.jpeg",
+        "assets/products/IMG_9149.jpeg"
+      ],
+      "description": "Weißer Ledersneaker mit reduzierter Linienführung, breiter Sohle und klassischer Schnürung."
+    },
+    {
+      "id": "lv-logo-sneaker",
+      "name": "Logo Sneaker – Weiß",
+      "category": "lifestyle",
+      "price": 162.5,
+      "sizes": [
+        42,
+        43,
+        46
+      ],
+      "image": "assets/products/IMG_9151.jpeg",
+      "gallery": [
+        "assets/products/IMG_9150.jpeg",
+        "assets/products/IMG_9151.jpeg",
+        "assets/products/IMG_9152.jpeg",
+        "assets/products/IMG_9153.jpeg",
+        "assets/products/IMG_9154.jpeg",
+        "assets/products/IMG_9155.jpeg",
+        "assets/products/IMG_9156.jpeg",
+        "assets/products/IMG_9157.jpeg",
+        "assets/products/IMG_9158.jpeg",
+        "assets/products/IMG_9159.jpeg"
+      ],
+      "description": "Weißer Sneaker aus Leder mit geprägten Monogramm-Details, dezenter Logo-Prägung und klassischer Cupsohle."
+    },
+    {
+      "id": "track-sneaker",
+      "name": "Track Sneaker – Schwarz",
+      "category": "street",
+      "price": 156,
+      "sizes": [
+        41,
+        42,
+        43
+      ],
+      "image": "assets/products/IMG_9160.jpeg",
+      "gallery": [
+        "assets/products/IMG_9160.jpeg",
+        "assets/products/IMG_9161.jpeg",
+        "assets/products/IMG_9162.jpeg",
+        "assets/products/IMG_9163.jpeg",
+        "assets/products/IMG_9164.jpeg",
+        "assets/products/IMG_9165.jpeg",
+        "assets/products/IMG_9166.jpeg",
+        "assets/products/IMG_9167.jpeg",
+        "assets/products/IMG_9168.jpeg"
+      ],
+      "description": "Technischer Sneaker mit mehrlagigem Obermaterial, dynamischer Linienführung und profilierter Gummisohle."
+    },
+    {
+      "id": "speed-slide",
+      "name": "Speed 2.0 Slide",
+      "category": "lifestyle",
+      "price": 84.5,
+      "sizes": [
+        43,
+        44,
+        45
+      ],
+      "image": "assets/products/IMG_9170.jpeg",
+      "gallery": [
+        "assets/products/IMG_9170.jpeg",
+        "assets/products/IMG_9171.jpeg",
+        "assets/products/IMG_9172.jpeg",
+        "assets/products/IMG_9173.jpeg",
+        "assets/products/IMG_9174.jpeg",
+        "assets/products/IMG_9175.jpeg",
+        "assets/products/IMG_9176.jpeg",
+        "assets/products/IMG_9177.jpeg",
+        "assets/products/IMG_9178.jpeg",
+        "assets/products/IMG_9179.jpeg"
+      ],
+      "description": "Sportliche Slide-Sandale mit breitem Textilriemen, ergonomisch geformtem Fußbett und markanter segmentierter Sohle."
+    },
+    {
+      "id": "bouncing-beige",
+      "name": "Bouncing Sneaker – Beige",
+      "category": "lifestyle",
+      "price": 130,
+      "sizes": [
+        41,
+        42,
+        45
+      ],
+      "image": "assets/products/IMG_9180.jpeg",
+      "gallery": [
+        "assets/products/IMG_9180.jpeg",
+        "assets/products/IMG_9181.jpeg",
+        "assets/products/IMG_9182.jpeg",
+        "assets/products/IMG_9183.jpeg",
+        "assets/products/IMG_9184.jpeg",
+        "assets/products/IMG_9185.jpeg",
+        "assets/products/IMG_9186.jpeg",
+        "assets/products/IMG_9187.jpeg",
+        "assets/products/IMG_9188.jpeg",
+        "assets/products/IMG_9189.jpeg"
+      ],
+      "description": "Voluminöser Sneaker mit Materialmix, hellen Veloursleder- und Mesh-Elementen sowie markanter Laufsohle."
+    },
+    {
+      "id": "speed-20",
+      "name": "Speed 2.0 Sneaker – Schwarz",
+      "category": "street",
+      "price": 156,
+      "sizes": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "image": "assets/products/IMG_9190.jpeg",
+      "gallery": [
+        "assets/products/IMG_9190.jpeg",
+        "assets/products/IMG_9191.jpeg",
+        "assets/products/IMG_9192.jpeg",
+        "assets/products/IMG_9193.jpeg",
+        "assets/products/IMG_9194.jpeg",
+        "assets/products/IMG_9195.jpeg",
+        "assets/products/IMG_9196.jpeg",
+        "assets/products/IMG_9197.jpeg",
+        "assets/products/IMG_9198.jpeg",
+        "assets/products/IMG_9199.jpeg"
+      ],
+      "description": "Sock-inspirierter Sneaker mit elastischem Strick-Obermaterial, kontrastierender Sohle und leichter Passform."
+    },
+    {
+      "id": "nike-mind-slide",
+      "name": "Mind Slide – Weiß",
+      "category": "lifestyle",
+      "price": 84.5,
+      "sizes": [
+        43,
+        44,
+        45
+      ],
+      "image": "assets/products/IMG_9200.jpeg",
+      "gallery": [
+        "assets/products/IMG_9200.jpeg",
+        "assets/products/IMG_9201.jpeg",
+        "assets/products/IMG_9202.jpeg",
+        "assets/products/IMG_9203.jpeg",
+        "assets/products/IMG_9204.jpeg",
+        "assets/products/IMG_9205.jpeg",
+        "assets/products/IMG_9206.jpeg",
+        "assets/products/IMG_9207.jpeg",
+        "assets/products/IMG_9208.jpeg",
+        "assets/products/IMG_9209.jpeg"
+      ],
+      "description": "Leichte Slide mit perforiertem Riemen und markant geformtem Fußbett."
+    },
+    {
+      "id": "yeezy-700",
+      "name": "Yeezy Boost 700",
+      "category": "running",
+      "price": 130,
+      "sizes": [
+        42,
+        43.33
+      ],
+      "image": "assets/products/IMG_9210.jpeg",
+      "gallery": [
+        "assets/products/IMG_9210.jpeg",
+        "assets/products/IMG_9211.jpeg",
+        "assets/products/IMG_9212.jpeg",
+        "assets/products/IMG_9213.jpeg",
+        "assets/products/IMG_9214.jpeg",
+        "assets/products/IMG_9215.jpeg",
+        "assets/products/IMG_9216.jpeg",
+        "assets/products/IMG_9217.jpeg",
+        "assets/products/IMG_9218.jpeg",
+        "assets/products/IMG_9219.jpeg"
+      ],
+      "description": "Chunky Runner mit mehrlagigem Obermaterial, voluminöser Zwischensohle und markantem Profil."
+    },
+    {
+      "id": "gel-kayano-14",
+      "name": "Gel-Kayano 14",
+      "category": "running",
+      "price": 110.5,
+      "sizes": [
+        42
+      ],
+      "image": "assets/products/IMG_9220.jpeg",
+      "gallery": [
+        "assets/products/IMG_9220.jpeg",
+        "assets/products/IMG_9221.jpeg",
+        "assets/products/IMG_9222.jpeg",
+        "assets/products/IMG_9223.jpeg",
+        "assets/products/IMG_9224.jpeg",
+        "assets/products/IMG_9225.jpeg",
+        "assets/products/IMG_9226.jpeg",
+        "assets/products/IMG_9227.jpeg",
+        "assets/products/IMG_9228.jpeg",
+        "assets/products/IMG_9229.jpeg"
+      ],
+      "description": "Retro-inspirierter Performance-Sneaker mit Mesh- und Synthetik-Overlays sowie GEL-Dämpfung."
+    },
+    {
+      "id": "the-ten-low",
+      "name": "The Ten – Low Sneaker",
+      "category": "limited",
+      "price": 156,
+      "sizes": [
+        42,
+        44,
+        45
+      ],
+      "image": "assets/products/IMG_9230.jpeg",
+      "gallery": [
+        "assets/products/IMG_9230.jpeg",
+        "assets/products/IMG_9231.jpeg",
+        "assets/products/IMG_9232.jpeg",
+        "assets/products/IMG_9233.jpeg",
+        "assets/products/IMG_9234.jpeg",
+        "assets/products/IMG_9235.jpeg",
+        "assets/products/IMG_9236.jpeg",
+        "assets/products/IMG_9238.jpeg",
+        "assets/products/IMG_9239.jpeg"
+      ],
+      "description": "Low-Top-Sneaker mit hellen Materialflächen, kontrastierenden Nähten und charakteristischen Off-White-Details."
+    },
+    {
+      "id": "trainer-denim",
+      "name": "Trainer – Monogram Denim",
+      "category": "limited",
+      "price": 162.5,
+      "sizes": [
+        41,
+        43,
+        44,
+        46
+      ],
+      "image": "assets/products/IMG_9240.jpeg",
+      "gallery": [
+        "assets/products/IMG_9240.jpeg",
+        "assets/products/IMG_9241.jpeg",
+        "assets/products/IMG_9242.jpeg",
+        "assets/products/IMG_9243.jpeg",
+        "assets/products/IMG_9244.jpeg",
+        "assets/products/IMG_9245.jpeg",
+        "assets/products/IMG_9246.jpeg",
+        "assets/products/IMG_9247.jpeg",
+        "assets/products/IMG_9248.jpeg",
+        "assets/products/IMG_9249.jpeg"
+      ],
+      "description": "Trainer-Sneaker mit Monogram-Denim, Lederdetails und markanter mehrteiliger Laufsohle."
+    },
+    {
+      "id": "americas-cup",
+      "name": "America’s Cup Sneaker",
+      "category": "lifestyle",
+      "price": 156,
+      "sizes": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "image": "assets/products/IMG_9250.jpeg",
+      "gallery": [
+        "assets/products/IMG_9250.jpeg",
+        "assets/products/IMG_9251.jpeg",
+        "assets/products/IMG_9252.jpeg",
+        "assets/products/IMG_9254.jpeg",
+        "assets/products/IMG_9255.jpeg",
+        "assets/products/IMG_9256.jpeg",
+        "assets/products/IMG_9257.jpeg",
+        "assets/products/IMG_9258.jpeg",
+        "assets/products/IMG_9259.jpeg"
+      ],
+      "description": "Sportlich-eleganter Sneaker mit Leder- und Textilpartien, schlanker Silhouette und griffiger Gummisohle."
+    },
+    {
+      "id": "bouncing-dark",
+      "name": "Bouncing Sneaker – Dunkel",
+      "category": "street",
+      "price": 130,
+      "sizes": [
+        41,
+        45,
+        46
+      ],
+      "image": "assets/products/IMG_9260.jpeg",
+      "gallery": [
+        "assets/products/IMG_9260.jpeg",
+        "assets/products/IMG_9261.jpeg",
+        "assets/products/IMG_9262.jpeg",
+        "assets/products/IMG_9264.jpeg",
+        "assets/products/IMG_9265.jpeg",
+        "assets/products/IMG_9266.jpeg",
+        "assets/products/IMG_9267.jpeg",
+        "assets/products/IMG_9268.jpeg",
+        "assets/products/IMG_9269.jpeg"
+      ],
+      "description": "Sneaker mit textiler und veloursartiger Materialkombination, markanter profilierter Sohle und kontrastierenden Details."
+    },
+    {
+      "id": "leather-sneaker",
+      "name": "Leather Court Sneaker",
+      "category": "lifestyle",
+      "price": 156,
+      "sizes": [
+        42,
+        43,
+        45
+      ],
+      "image": "assets/products/IMG_9271.jpeg",
+      "gallery": [
+        "assets/products/IMG_9271.jpeg",
+        "assets/products/IMG_9272.jpeg",
+        "assets/products/IMG_9273.jpeg",
+        "assets/products/IMG_9274.jpeg",
+        "assets/products/IMG_9275.jpeg",
+        "assets/products/IMG_9276.jpeg",
+        "assets/products/IMG_9277.jpeg",
+        "assets/products/IMG_9278.jpeg"
+      ],
+      "description": "Klassischer Ledersneaker mit zurückhaltender Silhouette, hochwertig wirkenden Details und alltagstauglicher Sohle."
+    }
   ]
 }
