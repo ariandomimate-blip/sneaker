@@ -68,7 +68,6 @@
       ],
       "image": "assets/products/IMG_9121.jpeg",
       "gallery": [
-        "assets/products/IMG_9120.jpeg",
         "assets/products/IMG_9121.jpeg",
         "assets/products/IMG_9122.jpeg",
         "assets/products/IMG_9123.jpeg",
@@ -98,11 +97,10 @@
         43,
         45
       ],
-      "image": "assets/products/IMG_9131.jpeg",
+      "image": "assets/products/IMG_9132.jpeg",
       "gallery": [
-        "assets/products/IMG_9130.jpeg",
-        "assets/products/IMG_9131.jpeg",
         "assets/products/IMG_9132.jpeg",
+        "assets/products/IMG_9131.jpeg",
         "assets/products/IMG_9133.jpeg",
         "assets/products/IMG_9134.jpeg",
         "assets/products/IMG_9135.jpeg",
@@ -160,7 +158,6 @@
       ],
       "image": "assets/products/IMG_9151.jpeg",
       "gallery": [
-        "assets/products/IMG_9150.jpeg",
         "assets/products/IMG_9151.jpeg",
         "assets/products/IMG_9152.jpeg",
         "assets/products/IMG_9153.jpeg",
@@ -188,10 +185,10 @@
         42,
         43
       ],
-      "image": "assets/products/IMG_9160.jpeg",
+      "image": "assets/products/IMG_9161.jpeg",
       "gallery": [
-        "assets/products/IMG_9160.jpeg",
         "assets/products/IMG_9161.jpeg",
+        "assets/products/IMG_9160.jpeg",
         "assets/products/IMG_9162.jpeg",
         "assets/products/IMG_9163.jpeg",
         "assets/products/IMG_9164.jpeg",
@@ -280,10 +277,10 @@
         44,
         45
       ],
-      "image": "assets/products/IMG_9190.jpeg",
+      "image": "assets/products/IMG_9191.jpeg",
       "gallery": [
-        "assets/products/IMG_9190.jpeg",
         "assets/products/IMG_9191.jpeg",
+        "assets/products/IMG_9190.jpeg",
         "assets/products/IMG_9192.jpeg",
         "assets/products/IMG_9193.jpeg",
         "assets/products/IMG_9194.jpeg",
@@ -367,11 +364,10 @@
         44,
         45
       ],
-      "image": "assets/products/IMG_9230.jpeg",
+      "image": "assets/products/IMG_9232.jpeg",
       "gallery": [
-        "assets/products/IMG_9230.jpeg",
-        "assets/products/IMG_9231.jpeg",
         "assets/products/IMG_9232.jpeg",
+        "assets/products/IMG_9230.jpeg",
         "assets/products/IMG_9233.jpeg",
         "assets/products/IMG_9234.jpeg",
         "assets/products/IMG_9235.jpeg",
@@ -435,7 +431,6 @@
       "gallery": [
         "assets/products/IMG_9250.jpeg",
         "assets/products/IMG_9251.jpeg",
-        "assets/products/IMG_9252.jpeg",
         "assets/products/IMG_9254.jpeg",
         "assets/products/IMG_9255.jpeg",
         "assets/products/IMG_9256.jpeg",
@@ -460,10 +455,10 @@
         45,
         46
       ],
-      "image": "assets/products/IMG_9260.jpeg",
+      "image": "assets/products/IMG_9261.jpeg",
       "gallery": [
-        "assets/products/IMG_9260.jpeg",
         "assets/products/IMG_9261.jpeg",
+        "assets/products/IMG_9260.jpeg",
         "assets/products/IMG_9262.jpeg",
         "assets/products/IMG_9264.jpeg",
         "assets/products/IMG_9265.jpeg",
@@ -489,10 +484,10 @@
         43,
         45
       ],
-      "image": "assets/products/IMG_9271.jpeg",
+      "image": "assets/products/IMG_9272.jpeg",
       "gallery": [
-        "assets/products/IMG_9271.jpeg",
         "assets/products/IMG_9272.jpeg",
+        "assets/products/IMG_9271.jpeg",
         "assets/products/IMG_9273.jpeg",
         "assets/products/IMG_9274.jpeg",
         "assets/products/IMG_9275.jpeg",
@@ -504,5 +499,6 @@
       "priceStatus": "Kein belastbarer Modellvergleich – Preis unverändert bis zur eindeutigen Modellbestimmung."
     }
   ],
-  "pricingNote": "Verkaufspreise mit dokumentiertem Vergleichswert = höchstens 55 % des Vergleichswerts (mindestens 45 % darunter). Auf volle Euro wird abgerundet, damit der Mindestabstand nicht durch Aufrunden unterschritten wird. Vergleichswerte sind modell-, größen-, zustands- und verfügbarkeitsabhängig und müssen vor Veröffentlichung für genaue SKU, Zustand, Echtheit, Verfügbarkeit und Versand erneut geprüft werden. Produkte ohne belastbaren Modellvergleich bleiben bis zur eindeutigen Identifikation unverändert."
+  "pricingNote": "Verkaufspreise mit dokumentiertem Vergleichswert = höchstens 55 % des Vergleichswerts (mindestens 45 % darunter). Auf volle Euro wird abgerundet, damit der Mindestabstand nicht durch Aufrunden unterschritten wird. Vergleichswerte sind modell-, größen-, zustands- und verfügbarkeitsabhängig und müssen vor Veröffentlichung für genaue SKU, Zustand, Echtheit, Verfügbarkeit und Versand erneut geprüft werden. Produkte ohne belastbaren Modellvergleich bleiben bis zur eindeutigen Identifikation unverändert.",
+  "imagePresentationNote": "Startseitenbild je Produkt ist ein echtes Schuhfoto statt eines Markenlogo-Mockups. Reine Logo-/Screenshot-Dateien aus den Produktgalerien entfernt; Galerie beginnt mit dem gewählten Produktfoto."
 }
