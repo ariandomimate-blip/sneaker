@@ -256,31 +256,6 @@
       "description": "Sock-inspirierter Sneaker mit elastischem Strick-Obermaterial, kontrastierender Sohle und leichter Passform."
     },
     {
-      "id": "nike-mind-slide",
-      "name": "Mind Slide – Weiß",
-      "category": "lifestyle",
-      "price": 84.5,
-      "sizes": [
-        43,
-        44,
-        45
-      ],
-      "image": "assets/products/IMG_9200.jpeg",
-      "gallery": [
-        "assets/products/IMG_9200.jpeg",
-        "assets/products/IMG_9201.jpeg",
-        "assets/products/IMG_9202.jpeg",
-        "assets/products/IMG_9203.jpeg",
-        "assets/products/IMG_9204.jpeg",
-        "assets/products/IMG_9205.jpeg",
-        "assets/products/IMG_9206.jpeg",
-        "assets/products/IMG_9207.jpeg",
-        "assets/products/IMG_9208.jpeg",
-        "assets/products/IMG_9209.jpeg"
-      ],
-      "description": "Leichte Slide mit perforiertem Riemen und markant geformtem Fußbett."
-    },
-    {
       "id": "yeezy-700",
       "name": "Yeezy Boost 700",
       "category": "running",
@@ -431,7 +406,7 @@
     },
     {
       "id": "leather-sneaker",
-      "name": "Leather Court Sneaker",
+      "name": "Ledersneaker – Modell 17",
       "category": "lifestyle",
       "price": 156,
       "sizes": [
