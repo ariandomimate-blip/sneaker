@@ -28,7 +28,7 @@
       "id": "mcqueen-black",
       "name": "Oversized Sneaker – Schwarz",
       "category": "lifestyle",
-      "price": 143,
+      "price": 192.5,
       "sizes": [
         40,
         41,
@@ -48,13 +48,17 @@
         "assets/products/IMG_9118.jpeg",
         "assets/products/IMG_9119.jpeg"
       ],
-      "description": "Schwarzer Ledersneaker mit markanter Oversized-Sohle, cleanem Schnürdesign und kontrastierenden goldfarbenen Fersendetails."
+      "description": "Schwarzer Ledersneaker mit markanter Oversized-Sohle, cleanem Schnürdesign und kontrastierenden goldfarbenen Fersendetails.",
+      "comparisonPrice": 350,
+      "comparisonSource": "Solezilla Preisvergleich Alexander McQueen Oversized Black",
+      "comparisonUrl": "https://www.solezilla.de/brand/alexander-mcqueen/",
+      "discountVsComparison": 45
     },
     {
       "id": "the-ten-red",
       "name": "The Ten – High Sneaker",
       "category": "limited",
-      "price": 156,
+      "price": 258.5,
       "sizes": [
         42,
         43,
@@ -74,13 +78,17 @@
         "assets/products/IMG_9128.jpeg",
         "assets/products/IMG_9129.jpeg"
       ],
-      "description": "High-Top-Sneaker aus Leder mit kontrastierenden Farbflächen, seitlichem Swoosh und charakteristischen Off-White-Details."
+      "description": "High-Top-Sneaker aus Leder mit kontrastierenden Farbflächen, seitlichem Swoosh und charakteristischen Off-White-Details.",
+      "comparisonPrice": 470,
+      "comparisonSource": "Vorheriger Vergleich: The Ten High, unterer Vergleichswert",
+      "comparisonUrl": "https://de.vestiairecollective.com/herren-schuhe/sneakers/nike-x-off-white/air-presto/",
+      "discountVsComparison": 45
     },
     {
       "id": "stone-island-574",
       "name": "Stone Island x 574",
       "category": "street",
-      "price": 110.5,
+      "price": 202.37,
       "sizes": [
         40,
         41.5,
@@ -101,13 +109,17 @@
         "assets/products/IMG_9138.jpeg",
         "assets/products/IMG_9139.jpeg"
       ],
-      "description": "Retro-Laufsilhouette mit Veloursleder- und Textil-Elementen, markanter Zungenlasche und mehrfarbigen Einsätzen."
+      "description": "Retro-Laufsilhouette mit Veloursleder- und Textil-Elementen, markanter Zungenlasche und mehrfarbigen Einsätzen.",
+      "comparisonPrice": 367.95,
+      "comparisonSource": "Klarna New Balance x Stone Island 574",
+      "comparisonUrl": "https://www.klarna.com/de/shopping/pl/cl337/3205504745/Schuhe/New-Balance-x-Stone-Island/",
+      "discountVsComparison": 45
     },
     {
       "id": "mcqueen-white",
       "name": "Oversized Sneaker – Weiß",
       "category": "lifestyle",
-      "price": 143,
+      "price": 129.8,
       "sizes": [
         40,
         41,
@@ -126,13 +138,17 @@
         "assets/products/IMG_9148.jpeg",
         "assets/products/IMG_9149.jpeg"
       ],
-      "description": "Weißer Ledersneaker mit reduzierter Linienführung, breiter Sohle und klassischer Schnürung."
+      "description": "Weißer Ledersneaker mit reduzierter Linienführung, breiter Sohle und klassischer Schnürung.",
+      "comparisonPrice": 236,
+      "comparisonSource": "Solezilla Alexander McQueen Oversized White",
+      "comparisonUrl": "https://www.solezilla.de/brand/alexander-mcqueen/",
+      "discountVsComparison": 45
     },
     {
       "id": "lv-logo-sneaker",
       "name": "Logo Sneaker – Weiß",
       "category": "lifestyle",
-      "price": 162.5,
+      "price": 539,
       "sizes": [
         42,
         43,
@@ -151,13 +167,17 @@
         "assets/products/IMG_9158.jpeg",
         "assets/products/IMG_9159.jpeg"
       ],
-      "description": "Weißer Sneaker aus Leder mit geprägten Monogramm-Details, dezenter Logo-Prägung und klassischer Cupsohle."
+      "description": "Weißer Sneaker aus Leder mit geprägten Monogramm-Details, dezenter Logo-Prägung und klassischer Cupsohle.",
+      "comparisonPrice": 980,
+      "comparisonSource": "Louis Vuitton LV Classic Sneaker Weiß",
+      "comparisonUrl": "https://de.louisvuitton.com/deu-de/produkte/lv-classic-sneaker-nvprod6150001v/1AHSTB",
+      "discountVsComparison": 45
     },
     {
       "id": "track-sneaker",
       "name": "Track Sneaker – Schwarz",
       "category": "street",
-      "price": 156,
+      "price": 309.1,
       "sizes": [
         41,
         42,
@@ -175,13 +195,17 @@
         "assets/products/IMG_9167.jpeg",
         "assets/products/IMG_9168.jpeg"
       ],
-      "description": "Technischer Sneaker mit mehrlagigem Obermaterial, dynamischer Linienführung und profilierter Gummisohle."
+      "description": "Technischer Sneaker mit mehrlagigem Obermaterial, dynamischer Linienführung und profilierter Gummisohle.",
+      "comparisonPrice": 562,
+      "comparisonSource": "Solezilla Balenciaga Track Black niedrigstes Marktplatzangebot",
+      "comparisonUrl": "https://www.solezilla.de/balenciaga/balenciaga-sneaker/balenciaga-track-black/",
+      "discountVsComparison": 45
     },
     {
       "id": "speed-slide",
       "name": "Speed 2.0 Slide",
       "category": "lifestyle",
-      "price": 84.5,
+      "price": 140.25,
       "sizes": [
         43,
         44,
@@ -200,13 +224,17 @@
         "assets/products/IMG_9178.jpeg",
         "assets/products/IMG_9179.jpeg"
       ],
-      "description": "Sportliche Slide-Sandale mit breitem Textilriemen, ergonomisch geformtem Fußbett und markanter segmentierter Sohle."
+      "description": "Sportliche Slide-Sandale mit breitem Textilriemen, ergonomisch geformtem Fußbett und markanter segmentierter Sohle.",
+      "comparisonPrice": 255,
+      "comparisonSource": "StockX Balenciaga Speed 2.0 Slides Schwarz",
+      "comparisonUrl": "https://stockx.com/de-de/brands/balenciaga?category=shoes",
+      "discountVsComparison": 45
     },
     {
       "id": "bouncing-beige",
       "name": "Bouncing Sneaker – Beige",
       "category": "lifestyle",
-      "price": 130,
+      "price": 492.25,
       "sizes": [
         41,
         42,
@@ -225,13 +253,17 @@
         "assets/products/IMG_9188.jpeg",
         "assets/products/IMG_9189.jpeg"
       ],
-      "description": "Voluminöser Sneaker mit Materialmix, hellen Veloursleder- und Mesh-Elementen sowie markanter Laufsohle."
+      "description": "Voluminöser Sneaker mit Materialmix, hellen Veloursleder- und Mesh-Elementen sowie markanter Laufsohle.",
+      "comparisonPrice": 895,
+      "comparisonSource": "Hermès Bouncing Sneaker Schwarz offizieller Preis",
+      "comparisonUrl": "https://www.hermes.com/de/de/product/sneakers-bouncing-H242250Zv02/",
+      "discountVsComparison": 45
     },
     {
       "id": "speed-20",
       "name": "Speed 2.0 Sneaker – Schwarz",
       "category": "street",
-      "price": 156,
+      "price": 437.25,
       "sizes": [
         40,
         41,
@@ -253,13 +285,17 @@
         "assets/products/IMG_9198.jpeg",
         "assets/products/IMG_9199.jpeg"
       ],
-      "description": "Sock-inspirierter Sneaker mit elastischem Strick-Obermaterial, kontrastierender Sohle und leichter Passform."
+      "description": "Sock-inspirierter Sneaker mit elastischem Strick-Obermaterial, kontrastierender Sohle und leichter Passform.",
+      "comparisonPrice": 795,
+      "comparisonSource": "Vorheriger Vergleich: Balenciaga Speed 2.0 Sneaker offizieller Preis",
+      "comparisonUrl": "https://www.balenciaga.com/de-de/",
+      "discountVsComparison": 45
     },
     {
       "id": "yeezy-700",
       "name": "Yeezy Boost 700",
       "category": "running",
-      "price": 130,
+      "price": 74.25,
       "sizes": [
         42,
         43.33
@@ -277,13 +313,17 @@
         "assets/products/IMG_9218.jpeg",
         "assets/products/IMG_9219.jpeg"
       ],
-      "description": "Chunky Runner mit mehrlagigem Obermaterial, voluminöser Zwischensohle und markantem Profil."
+      "description": "Chunky Runner mit mehrlagigem Obermaterial, voluminöser Zwischensohle und markantem Profil.",
+      "comparisonPrice": 135,
+      "comparisonSource": "HYPEIBIZA Yeezy Boost 700, verfügbare EU42/43⅓ Angebote",
+      "comparisonUrl": "https://hypeibiza.com/de/brand/yeezy/yeezy-boost-700",
+      "discountVsComparison": 45
     },
     {
       "id": "gel-kayano-14",
       "name": "Gel-Kayano 14",
       "category": "running",
-      "price": 110.5,
+      "price": 44,
       "sizes": [
         42
       ],
@@ -300,13 +340,17 @@
         "assets/products/IMG_9228.jpeg",
         "assets/products/IMG_9229.jpeg"
       ],
-      "description": "Retro-inspirierter Performance-Sneaker mit Mesh- und Synthetik-Overlays sowie GEL-Dämpfung."
+      "description": "Retro-inspirierter Performance-Sneaker mit Mesh- und Synthetik-Overlays sowie GEL-Dämpfung.",
+      "comparisonPrice": 80,
+      "comparisonSource": "stylesoul Gel-Kayano 14 Bestpreis",
+      "comparisonUrl": "https://stylesoul.de/p/asics-asics-sneaker-gel-kayano-14-04550457191739",
+      "discountVsComparison": 45
     },
     {
       "id": "the-ten-low",
       "name": "The Ten – Low Sneaker",
       "category": "limited",
-      "price": 156,
+      "price": 173.25,
       "sizes": [
         42,
         44,
@@ -324,13 +368,17 @@
         "assets/products/IMG_9238.jpeg",
         "assets/products/IMG_9239.jpeg"
       ],
-      "description": "Low-Top-Sneaker mit hellen Materialflächen, kontrastierenden Nähten und charakteristischen Off-White-Details."
+      "description": "Low-Top-Sneaker mit hellen Materialflächen, kontrastierenden Nähten und charakteristischen Off-White-Details.",
+      "comparisonPrice": 315,
+      "comparisonSource": "Vestiaire Collective Nike x Off-White Air Presto niedrigstes gelistetes Angebot",
+      "comparisonUrl": "https://de.vestiairecollective.com/herren-schuhe/sneakers/nike-x-off-white/air-presto/",
+      "discountVsComparison": 45
     },
     {
       "id": "trainer-denim",
       "name": "Trainer – Monogram Denim",
       "category": "limited",
-      "price": 162.5,
+      "price": 665.5,
       "sizes": [
         41,
         43,
@@ -350,13 +398,17 @@
         "assets/products/IMG_9248.jpeg",
         "assets/products/IMG_9249.jpeg"
       ],
-      "description": "Trainer-Sneaker mit Monogram-Denim, Lederdetails und markanter mehrteiliger Laufsohle."
+      "description": "Trainer-Sneaker mit Monogram-Denim, Lederdetails und markanter mehrteiliger Laufsohle.",
+      "comparisonPrice": 1210,
+      "comparisonSource": "Louis Vuitton LV Trainer Monogram Denim",
+      "comparisonUrl": "https://de.louisvuitton.com/deu-de/produkte/lv-trainer-sneaker-nvprod7600108v/1AKCFA",
+      "discountVsComparison": 45
     },
     {
       "id": "americas-cup",
       "name": "America’s Cup Sneaker",
       "category": "lifestyle",
-      "price": 156,
+      "price": 434.5,
       "sizes": [
         40,
         41,
@@ -378,13 +430,17 @@
         "assets/products/IMG_9258.jpeg",
         "assets/products/IMG_9259.jpeg"
       ],
-      "description": "Sportlich-eleganter Sneaker mit Leder- und Textilpartien, schlanker Silhouette und griffiger Gummisohle."
+      "description": "Sportlich-eleganter Sneaker mit Leder- und Textilpartien, schlanker Silhouette und griffiger Gummisohle.",
+      "comparisonPrice": 790,
+      "comparisonSource": "Prada America's Cup offizieller Preis",
+      "comparisonUrl": "https://www.prada.com/de/de/americas-cup.html",
+      "discountVsComparison": 45
     },
     {
       "id": "bouncing-dark",
       "name": "Bouncing Sneaker – Dunkel",
       "category": "street",
-      "price": 130,
+      "price": 492.25,
       "sizes": [
         41,
         45,
@@ -402,7 +458,11 @@
         "assets/products/IMG_9268.jpeg",
         "assets/products/IMG_9269.jpeg"
       ],
-      "description": "Sneaker mit textiler und veloursartiger Materialkombination, markanter profilierter Sohle und kontrastierenden Details."
+      "description": "Sneaker mit textiler und veloursartiger Materialkombination, markanter profilierter Sohle und kontrastierenden Details.",
+      "comparisonPrice": 895,
+      "comparisonSource": "Hermès Bouncing Sneaker offizieller Preis",
+      "comparisonUrl": "https://www.hermes.com/de/de/product/sneakers-bouncing-H242250Zv02/",
+      "discountVsComparison": 45
     },
     {
       "id": "leather-sneaker",
@@ -425,7 +485,9 @@
         "assets/products/IMG_9277.jpeg",
         "assets/products/IMG_9278.jpeg"
       ],
-      "description": "Klassischer Ledersneaker mit zurückhaltender Silhouette, hochwertig wirkenden Details und alltagstauglicher Sohle."
+      "description": "Klassischer Ledersneaker mit zurückhaltender Silhouette, hochwertig wirkenden Details und alltagstauglicher Sohle.",
+      "priceStatus": "Kein belastbarer Modellvergleich – Preis unverändert bis zur eindeutigen Modellbestimmung."
     }
-  ]
+  ],
+  "pricingNote": "Neue Verkaufspreise = 55 % des jeweils dokumentierten niedrigsten Vergleichswerts (45 % darunter). Vergleichswerte sind modell-/größen-/zustandsabhängig und müssen vor Veröffentlichung auf genaue SKU, Zustand, Echtheit, Verfügbarkeit und Versand geprüft werden. Unbekanntes Ledersneaker-Modell vorerst unverändert."
 }
