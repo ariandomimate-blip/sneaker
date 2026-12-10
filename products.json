@@ -28,7 +28,7 @@
       "id": "mcqueen-black",
       "name": "Oversized Sneaker – Schwarz",
       "category": "lifestyle",
-      "price": 192.5,
+      "price": 200,
       "sizes": [
         40,
         41,
@@ -58,7 +58,7 @@
       "id": "the-ten-red",
       "name": "The Ten – High Sneaker",
       "category": "limited",
-      "price": 258.5,
+      "price": 260,
       "sizes": [
         42,
         43,
@@ -88,7 +88,7 @@
       "id": "stone-island-574",
       "name": "Stone Island x 574",
       "category": "street",
-      "price": 202.37,
+      "price": 210,
       "sizes": [
         40,
         41.5,
@@ -119,7 +119,7 @@
       "id": "mcqueen-white",
       "name": "Oversized Sneaker – Weiß",
       "category": "lifestyle",
-      "price": 129.8,
+      "price": 130,
       "sizes": [
         40,
         41,
@@ -148,7 +148,7 @@
       "id": "lv-logo-sneaker",
       "name": "Logo Sneaker – Weiß",
       "category": "lifestyle",
-      "price": 539,
+      "price": 540,
       "sizes": [
         42,
         43,
@@ -177,7 +177,7 @@
       "id": "track-sneaker",
       "name": "Track Sneaker – Schwarz",
       "category": "street",
-      "price": 309.1,
+      "price": 310,
       "sizes": [
         41,
         42,
@@ -205,7 +205,7 @@
       "id": "speed-slide",
       "name": "Speed 2.0 Slide",
       "category": "lifestyle",
-      "price": 140.25,
+      "price": 150,
       "sizes": [
         43,
         44,
@@ -234,7 +234,7 @@
       "id": "bouncing-beige",
       "name": "Bouncing Sneaker – Beige",
       "category": "lifestyle",
-      "price": 492.25,
+      "price": 500,
       "sizes": [
         41,
         42,
@@ -263,7 +263,7 @@
       "id": "speed-20",
       "name": "Speed 2.0 Sneaker – Schwarz",
       "category": "street",
-      "price": 437.25,
+      "price": 440,
       "sizes": [
         40,
         41,
@@ -295,7 +295,7 @@
       "id": "yeezy-700",
       "name": "Yeezy Boost 700",
       "category": "running",
-      "price": 74.25,
+      "price": 80,
       "sizes": [
         42,
         43.33
@@ -323,7 +323,7 @@
       "id": "gel-kayano-14",
       "name": "Gel-Kayano 14",
       "category": "running",
-      "price": 44,
+      "price": 50,
       "sizes": [
         42
       ],
@@ -350,7 +350,7 @@
       "id": "the-ten-low",
       "name": "The Ten – Low Sneaker",
       "category": "limited",
-      "price": 173.25,
+      "price": 180,
       "sizes": [
         42,
         44,
@@ -378,7 +378,7 @@
       "id": "trainer-denim",
       "name": "Trainer – Monogram Denim",
       "category": "limited",
-      "price": 665.5,
+      "price": 670,
       "sizes": [
         41,
         43,
@@ -408,7 +408,7 @@
       "id": "americas-cup",
       "name": "America’s Cup Sneaker",
       "category": "lifestyle",
-      "price": 434.5,
+      "price": 440,
       "sizes": [
         40,
         41,
@@ -440,7 +440,7 @@
       "id": "bouncing-dark",
       "name": "Bouncing Sneaker – Dunkel",
       "category": "street",
-      "price": 492.25,
+      "price": 500,
       "sizes": [
         41,
         45,
@@ -468,7 +468,7 @@
       "id": "leather-sneaker",
       "name": "Ledersneaker – Modell 17",
       "category": "lifestyle",
-      "price": 156,
+      "price": 160,
       "sizes": [
         42,
         43,
@@ -489,5 +489,5 @@
       "priceStatus": "Kein belastbarer Modellvergleich – Preis unverändert bis zur eindeutigen Modellbestimmung."
     }
   ],
-  "pricingNote": "Neue Verkaufspreise = 55 % des jeweils dokumentierten niedrigsten Vergleichswerts (45 % darunter). Vergleichswerte sind modell-/größen-/zustandsabhängig und müssen vor Veröffentlichung auf genaue SKU, Zustand, Echtheit, Verfügbarkeit und Versand geprüft werden. Unbekanntes Ledersneaker-Modell vorerst unverändert."
+  "pricingNote": "Neue Verkaufspreise = 55 % des jeweils dokumentierten niedrigsten Vergleichswerts (45 % darunter). Vergleichswerte sind modell-/größen-/zustandsabhängig und müssen vor Veröffentlichung auf genaue SKU, Zustand, Echtheit, Verfügbarkeit und Versand geprüft werden. Unbekanntes Ledersneaker-Modell vorerst unverändert. Alle angezeigten Verkaufspreise wurden auf den nächsten vollen Zehner aufgerundet."
 }
