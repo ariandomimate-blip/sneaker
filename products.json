@@ -28,7 +28,7 @@
       "id": "mcqueen-black",
       "name": "Oversized Sneaker – Schwarz",
       "category": "lifestyle",
-      "price": 194,
+      "price": 192,
       "sizes": [
         40,
         41,
@@ -52,14 +52,14 @@
       "comparisonPrice": 350,
       "comparisonSource": "Solezilla Preisvergleich Alexander McQueen Oversized Black",
       "comparisonUrl": "https://www.solezilla.de/brand/alexander-mcqueen/",
-      "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "discountVsComparison": 45.14,
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "the-ten-red",
       "name": "The Ten – High Sneaker",
       "category": "limited",
-      "price": 260,
+      "price": 258,
       "sizes": [
         42,
         43,
@@ -83,14 +83,14 @@
       "comparisonPrice": 470,
       "comparisonSource": "Vorheriger Vergleich: The Ten High, unterer Vergleichswert",
       "comparisonUrl": "https://de.vestiairecollective.com/herren-schuhe/sneakers/nike-x-off-white/air-presto/",
-      "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "discountVsComparison": 45.11,
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "stone-island-574",
       "name": "Stone Island x 574",
       "category": "street",
-      "price": 204,
+      "price": 202,
       "sizes": [
         40,
         41.5,
@@ -115,14 +115,14 @@
       "comparisonPrice": 367.95,
       "comparisonSource": "Klarna New Balance x Stone Island 574",
       "comparisonUrl": "https://www.klarna.com/de/shopping/pl/cl337/3205504745/Schuhe/New-Balance-x-Stone-Island/",
-      "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "discountVsComparison": 45.1,
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "mcqueen-white",
       "name": "Oversized Sneaker – Weiß",
       "category": "lifestyle",
-      "price": 130,
+      "price": 129,
       "sizes": [
         40,
         41,
@@ -145,14 +145,14 @@
       "comparisonPrice": 236,
       "comparisonSource": "Solezilla Alexander McQueen Oversized White",
       "comparisonUrl": "https://www.solezilla.de/brand/alexander-mcqueen/",
-      "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "discountVsComparison": 45.34,
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "lv-logo-sneaker",
       "name": "Logo Sneaker – Weiß",
       "category": "lifestyle",
-      "price": 540,
+      "price": 539,
       "sizes": [
         42,
         43,
@@ -176,13 +176,13 @@
       "comparisonSource": "Louis Vuitton LV Classic Sneaker Weiß",
       "comparisonUrl": "https://de.louisvuitton.com/deu-de/produkte/lv-classic-sneaker-nvprod6150001v/1AHSTB",
       "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "track-sneaker",
       "name": "Track Sneaker – Schwarz",
       "category": "street",
-      "price": 310,
+      "price": 309,
       "sizes": [
         41,
         42,
@@ -204,14 +204,14 @@
       "comparisonPrice": 562,
       "comparisonSource": "Solezilla Balenciaga Track Black niedrigstes Marktplatzangebot",
       "comparisonUrl": "https://www.solezilla.de/balenciaga/balenciaga-sneaker/balenciaga-track-black/",
-      "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "discountVsComparison": 45.02,
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "speed-slide",
       "name": "Speed 2.0 Slide",
       "category": "lifestyle",
-      "price": 142,
+      "price": 140,
       "sizes": [
         43,
         44,
@@ -234,14 +234,14 @@
       "comparisonPrice": 255,
       "comparisonSource": "StockX Balenciaga Speed 2.0 Slides Schwarz",
       "comparisonUrl": "https://stockx.com/de-de/brands/balenciaga?category=shoes",
-      "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "discountVsComparison": 45.1,
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "bouncing-beige",
       "name": "Bouncing Sneaker – Beige",
       "category": "lifestyle",
-      "price": 494,
+      "price": 492,
       "sizes": [
         41,
         42,
@@ -264,14 +264,14 @@
       "comparisonPrice": 895,
       "comparisonSource": "Hermès Bouncing Sneaker Schwarz offizieller Preis",
       "comparisonUrl": "https://www.hermes.com/de/de/product/sneakers-bouncing-H242250Zv02/",
-      "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "discountVsComparison": 45.03,
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "speed-20",
       "name": "Speed 2.0 Sneaker – Schwarz",
       "category": "street",
-      "price": 438,
+      "price": 437,
       "sizes": [
         40,
         41,
@@ -297,14 +297,14 @@
       "comparisonPrice": 795,
       "comparisonSource": "Vorheriger Vergleich: Balenciaga Speed 2.0 Sneaker offizieller Preis",
       "comparisonUrl": "https://www.balenciaga.com/de-de/",
-      "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "discountVsComparison": 45.03,
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "yeezy-700",
       "name": "Yeezy Boost 700",
       "category": "running",
-      "price": 76,
+      "price": 74,
       "sizes": [
         42,
         43.33
@@ -326,8 +326,8 @@
       "comparisonPrice": 135,
       "comparisonSource": "HYPEIBIZA Yeezy Boost 700, verfügbare EU42/43⅓ Angebote",
       "comparisonUrl": "https://hypeibiza.com/de/brand/yeezy/yeezy-boost-700",
-      "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "discountVsComparison": 45.19,
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "gel-kayano-14",
@@ -355,13 +355,13 @@
       "comparisonSource": "stylesoul Gel-Kayano 14 Bestpreis",
       "comparisonUrl": "https://stylesoul.de/p/asics-asics-sneaker-gel-kayano-14-04550457191739",
       "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "the-ten-low",
       "name": "The Ten – Low Sneaker",
       "category": "limited",
-      "price": 174,
+      "price": 173,
       "sizes": [
         42,
         44,
@@ -383,14 +383,14 @@
       "comparisonPrice": 315,
       "comparisonSource": "Vestiaire Collective Nike x Off-White Air Presto niedrigstes gelistetes Angebot",
       "comparisonUrl": "https://de.vestiairecollective.com/herren-schuhe/sneakers/nike-x-off-white/air-presto/",
-      "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "discountVsComparison": 45.08,
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "trainer-denim",
       "name": "Trainer – Monogram Denim",
       "category": "limited",
-      "price": 666,
+      "price": 665,
       "sizes": [
         41,
         43,
@@ -414,14 +414,14 @@
       "comparisonPrice": 1210,
       "comparisonSource": "Louis Vuitton LV Trainer Monogram Denim",
       "comparisonUrl": "https://de.louisvuitton.com/deu-de/produkte/lv-trainer-sneaker-nvprod7600108v/1AKCFA",
-      "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "discountVsComparison": 45.04,
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "americas-cup",
       "name": "America’s Cup Sneaker",
       "category": "lifestyle",
-      "price": 436,
+      "price": 434,
       "sizes": [
         40,
         41,
@@ -447,14 +447,14 @@
       "comparisonPrice": 790,
       "comparisonSource": "Prada America's Cup offizieller Preis",
       "comparisonUrl": "https://www.prada.com/de/de/americas-cup.html",
-      "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "discountVsComparison": 45.06,
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "bouncing-dark",
       "name": "Bouncing Sneaker – Dunkel",
       "category": "street",
-      "price": 494,
+      "price": 492,
       "sizes": [
         41,
         45,
@@ -476,8 +476,8 @@
       "comparisonPrice": 895,
       "comparisonSource": "Hermès Bouncing Sneaker offizieller Preis",
       "comparisonUrl": "https://www.hermes.com/de/de/product/sneakers-bouncing-H242250Zv02/",
-      "discountVsComparison": 45,
-      "roundingRule": "Auf den nächsten geraden Eurobetrag aufgerundet"
+      "discountVsComparison": 45.03,
+      "roundingRule": "Auf volle Euro abgerundet; mindestens 45 % Preisabstand zum dokumentierten Vergleichswert."
     },
     {
       "id": "leather-sneaker",
@@ -504,5 +504,5 @@
       "priceStatus": "Kein belastbarer Modellvergleich – Preis unverändert bis zur eindeutigen Modellbestimmung."
     }
   ],
-  "pricingNote": "Verkaufspreis = Vergleichspreis × 0,55 (45 % günstiger), anschließend auf den nächsten geraden Eurobetrag aufgerundet. Produkte ohne belastbaren Vergleichswert bleiben unverändert."
+  "pricingNote": "Verkaufspreise mit dokumentiertem Vergleichswert = höchstens 55 % des Vergleichswerts (mindestens 45 % darunter). Auf volle Euro wird abgerundet, damit der Mindestabstand nicht durch Aufrunden unterschritten wird. Vergleichswerte sind modell-, größen-, zustands- und verfügbarkeitsabhängig und müssen vor Veröffentlichung für genaue SKU, Zustand, Echtheit, Verfügbarkeit und Versand erneut geprüft werden. Produkte ohne belastbaren Modellvergleich bleiben bis zur eindeutigen Identifikation unverändert."
 }
